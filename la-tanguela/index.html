@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurante La Tanguela — Tapas y arroces en Corrales, Huelva</title>
+<meta name="description" content="Restaurante La Tanguela en Corrales (Aljaraque, Huelva). Tapas caseras, arroces por encargo y pescado fresco. Carta, horarios, reseñas y reserva.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,440;9..144,560;9..144,650&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">La Tanguela<span class="sub">Restaurante · Corrales</span></div>
+  <input type="checkbox" id="navToggle" style="display:none;">
+  <label for="navToggle" class="navbtn">☰</label>
+  <nav>
+    <a href="#carta">Carta</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#horarios">Horarios</a>
+    <a href="#opiniones">Opiniones</a>
+    <a class="cta" href="tel:+34666212895">Reservar</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">Corrales · Aljaraque · Huelva</span>
+    <h1>Tapas caseras<br>y arroces <em>de cuchara</em></h1>
+    <div class="hero-row">
+      <p class="tag">Cocina de mercado junto a la ría de Huelva: fritos del día, arroces por encargo y una terraza que no se vacía. Especialidad en tapas caseras y arroces desde hace más de una década.</p>
+      <div class="hero-stats">
+        <div class="hstat"><b>4,6★</b><span>+790 reseñas</span></div>
+        <div class="hstat"><b>N.º 1</b><span>en Corrales</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee">
+  <div>
+    <span>Croquetas de boletus y trufa</span>
+    <span>Cachopo de ternera</span>
+    <span>Arroz caldoso de bogavante</span>
+    <span>Tataki de atún</span>
+    <span>Terraza abierta todo el año</span>
+    <span>Croquetas de boletus y trufa</span>
+    <span>Cachopo de ternera</span>
+    <span>Arroz caldoso de bogavante</span>
+    <span>Tataki de atún</span>
+    <span>Terraza abierta todo el año</span>
+  </div>
+</div>
+
+<section id="nosotros">
+  <div class="wrap about-grid">
+    <div>
+      <span class="shead kicker" style="border:0;padding:0;margin-bottom:.8rem;">Sobre la casa</span>
+      <p class="lead">Empezamos como un bar de tapas en la calle Lazareto y hoy somos el sitio al que la gente de Corrales vuelve para comer, para cenar y para las sobremesas que se alargan.</p>
+      <p>Trabajamos con pescado de lonja, ibéricos y producto de temporada: gazpacho en verano, guisos entre semana y arroces por encargo para compartir. El dueño supervisa cada plato antes de que salga a mesa, y se nota en el ritmo con que llega la comida.</p>
+      <p>Dentro, comedor pequeño y cuidado; fuera, una terraza muy bien acondicionada para las noches de Huelva. Se admiten perros, hay tronas para los más pequeños y aceptamos tarjeta.</p>
+    </div>
+    <div class="feature-list">
+      <div class="feature"><h4>Especialidad</h4><p>Tapas caseras y arroces por encargo (mínimo 2 personas), con pescado fresco de la zona.</p></div>
+      <div class="feature"><h4>Terraza</h4><p>Terraza exterior renovada, ideal para cenas de verano y grupos.</p></div>
+      <div class="feature"><h4>Grupos y eventos</h4><p>Reservas para celebraciones y comidas de empresa. Se recomienda reservar con antelación.</p></div>
+      <div class="feature"><h4>Pet friendly</h4><p>Se puede comer en el interior acompañado de tu perro.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="carta" style="background:var(--bg2);">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <span class="kicker">La carta</span>
+        <h2>De la barra al arroz por encargo</h2>
+      </div>
+      <p>Selección de nuestra carta actual. Precios en euros; los platos marcados con doble precio se sirven en ración de tapa // ración completa.</p>
+    </div>
+
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-panel="entrantes">Para abrir boca</button>
+      <button class="tab" data-panel="compartir">Ideal para compartir</button>
+      <button class="tab" data-panel="fritos">Amantes del frito</button>
+      <button class="tab" data-panel="mar">Del mar a la mesa</button>
+      <button class="tab" data-panel="arroces">Arroces por encargo</button>
+      <button class="tab" data-panel="carnes">Carnes y guisos</button>
+      <button class="tab" data-panel="postres">Postres caseros</button>
+    </div>
+
+    <div class="menu-panel active" id="entrantes">
+      <div class="menu-list">
+        <div class="mitem"><div><div class="mname">Ensalada "La Tanguela"</div><div class="mdesc">Queso de cabra, vinagreta de naranja y mermelada</div></div><div class="mprice">6 // 9,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Bombas de queso</div><div class="mdesc">Mermeladas de fresa y frambuesa, miel y frutos secos</div></div><div class="mprice">5,50 // 8,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Ensaladilla de gambón</div><div class="mdesc">Con huevo pasteurizado</div></div><div class="mprice">6,50 // 12,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Papas aliñadas</div><div class="mdesc">Con atún, cebolla y perejil fresco</div></div><div class="mprice">6 // 11 €</div></div>
+        <div class="mitem"><div><div class="mname">Tataki de atún</div><div class="mdesc">Soja y sésamo</div></div><div class="mprice">8,50 // 16 €</div></div>
+        <div class="mitem"><div><div class="mname">Tartar de salmón ahumado</div><div class="mdesc">Aguacate y cebolla morada</div></div><div class="mprice">15,50 €</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="compartir">
+      <div class="menu-list">
+        <div class="mitem"><div><div class="mname">Papas arrugás con mojo picón</div><div class="mdesc"></div></div><div class="mprice">5,50 // 9 €</div></div>
+        <div class="mitem"><div><div class="mname">Rejo de pulpo a la plancha</div><div class="mdesc">Con alioli negro</div></div><div class="mprice">18,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Huevos rotos</div><div class="mdesc">Con gambones al ajillo</div></div><div class="mprice">15 €</div></div>
+        <div class="mitem"><div><div class="mname">Revuelto de la casa</div><div class="mdesc">Chorizo, morcilla, gambón y jamón</div></div><div class="mprice">10 €</div></div>
+        <div class="mitem"><div><div class="mname">Pavías de berenjena</div><div class="mdesc">Con alioli de miel de caña</div></div><div class="mprice">5,50 // 9 €</div></div>
+        <div class="mitem"><div><div class="mname">Hojaldre gratinado de marisco</div><div class="mdesc"></div></div><div class="mprice">9,50 €</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="fritos">
+      <div class="menu-list">
+        <div class="mitem"><div><div class="mname">Chocos fritos</div><div class="mdesc"></div></div><div class="mprice">6,50 // 12,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Croquetas de jamón caseras</div><div class="mdesc"></div></div><div class="mprice">8 // 14 €</div></div>
+        <div class="mitem"><div><div class="mname">Croquetas de boletus y trufa</div><div class="mdesc"></div></div><div class="mprice">8,50 // 14 €</div></div>
+        <div class="mitem"><div><div class="mname">Cartucho frito variado</div><div class="mdesc">Choco, adobo, gambón y boquerón</div></div><div class="mprice">15 €</div></div>
+        <div class="mitem"><div><div class="mname">Adobo de cazón</div><div class="mdesc"></div></div><div class="mprice">6 // 10 €</div></div>
+        <div class="mitem"><div><div class="mname">Gyozas de pollo</div><div class="mdesc">Con mahonesa teriyaki</div></div><div class="mprice">7,50 // 12,50 €</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="mar">
+      <div class="menu-list">
+        <div class="mitem"><div><div class="mname">Sardinas a la plancha</div><div class="mdesc">Con pan de pueblo tostado y ajo</div></div><div class="mprice">8,50 // 16 €</div></div>
+        <div class="mitem"><div><div class="mname">Chirlas de Punta Umbría</div><div class="mdesc"></div></div><div class="mprice">8 // 14 €</div></div>
+        <div class="mitem"><div><div class="mname">Pez espada fresco</div><div class="mdesc">A la plancha</div></div><div class="mprice">5,50 € / 100 g</div></div>
+        <div class="mitem"><div><div class="mname">Merluza a la plancha</div><div class="mdesc"></div></div><div class="mprice">6 € / 100 g</div></div>
+        <div class="mitem"><div><div class="mname">Bacalao especial</div><div class="mdesc">En crema de marisco y gambones</div></div><div class="mprice">18,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Atún a la "Tanguela"</div><div class="mdesc"></div></div><div class="mprice">8,50 // 16 €</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="arroces">
+      <p class="menu-note">Por encargo · pedido mínimo 2 personas · precio por unidad/persona</p>
+      <div class="menu-list">
+        <div class="mitem"><div><div class="mname">Paella ibérica con costra de queso</div><div class="mdesc">La más vendida de la casa</div></div><div class="mprice">14 €</div></div>
+        <div class="mitem"><div><div class="mname">Paella de marisco o mixta</div><div class="mdesc"></div></div><div class="mprice">12,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Arroz negro de marisco y choco</div><div class="mdesc">Estilo paella</div></div><div class="mprice">13,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Arroz caldoso de marisco</div><div class="mdesc"></div></div><div class="mprice">12,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Arroz caldoso de boletus y carne</div><div class="mdesc"></div></div><div class="mprice">12,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Arroz caldoso de bogavante</div><div class="mdesc"></div></div><div class="mprice">18,50 €</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="carnes">
+      <div class="menu-list">
+        <div class="mitem"><div><div class="mname">Cachopo de ternera (300 g aprox.)</div><div class="mdesc">Con salsa roquefort</div></div><div class="mprice">22 €</div></div>
+        <div class="mitem"><div><div class="mname">Carrilleras al Pedro Ximénez</div><div class="mdesc"></div></div><div class="mprice">8,50 // 14 €</div></div>
+        <div class="mitem"><div><div class="mname">Trinchero ibérico</div><div class="mdesc">Para dos personas</div></div><div class="mprice">22 €</div></div>
+        <div class="mitem"><div><div class="mname">Costillar de cerdo BBQ</div><div class="mdesc">Salsa de barbacoa suave</div></div><div class="mprice">18,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Presa paleta ibérica</div><div class="mdesc"></div></div><div class="mprice">16,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Punta de solomillo</div><div class="mdesc">Salsa mojo o roquefort</div></div><div class="mprice">8,50 // 14 €</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="postres">
+      <div class="menu-list">
+        <div class="mitem"><div><div class="mname">Tarta "La Tanguela"</div><div class="mdesc">Tocino de cielo, nata, crema pastelera y almendras</div></div><div class="mprice">5,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Maceta "La Tanguela"</div><div class="mdesc">Mousse de chocolate blanco y arena de oreo</div></div><div class="mprice">5 €</div></div>
+        <div class="mitem"><div><div class="mname">Hojaldre relleno de dulce de leche o Nocilla</div><div class="mdesc">El más vendido</div></div><div class="mprice">5,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Vasito de Kinder o de Nutella</div><div class="mdesc">Caseros</div></div><div class="mprice">4 €</div></div>
+        <div class="mitem"><div><div class="mname">Arroz con leche casero</div><div class="mdesc"></div></div><div class="mprice">3,50 €</div></div>
+        <div class="mitem"><div><div class="mname">Tocino de cielo</div><div class="mdesc"></div></div><div class="mprice">4 €</div></div>
+      </div>
+    </div>
+
+    <p class="allergen-note">Consulta con el equipo de sala por alérgenos e intolerancias (gluten, lácteos, frutos de cáscara, crustáceos, moluscos y pescado están presentes en varios platos de la carta). Pan, picos, aceitunas y servicio de mesa: 0,80 € por persona.</p>
+  </div>
+</section>
+
+<section id="horarios">
+  <div class="wrap info-grid">
+    <div>
+      <span class="shead kicker" style="border:0;padding:0;margin-bottom:.8rem;">Horario</span>
+      <table class="hours-table">
+        <tr class="closed"><td>Lunes</td><td>Cerrado</td></tr>
+        <tr><td>Martes</td><td>11:00–17:00 · 20:30–00:00</td></tr>
+        <tr><td>Miércoles</td><td>11:00–17:30 · 20:30–00:00</td></tr>
+        <tr><td>Jueves</td><td>11:00–17:30 · 20:30–00:00</td></tr>
+        <tr><td>Viernes</td><td>11:00–17:30 · 20:30–00:30</td></tr>
+        <tr><td>Sábado</td><td>11:30–17:30 · 20:30–00:30</td></tr>
+        <tr class="closed"><td>Domingo</td><td>Cerrado</td></tr>
+      </table>
+    </div>
+    <div class="contact-card">
+      <h3>Reservas y contacto</h3>
+      <div class="contact-row"><span>Dirección</span><span>C. Lazareto, 9, 21120 Corrales, Huelva</span></div>
+      <div class="contact-row"><span>Teléfono</span><a href="tel:+34666212895">666 21 28 95</a></div>
+      <div class="contact-row"><span>Valoración</span><span>4,6 ★ (Google)</span></div>
+      <div class="contact-row"><span>Precio medio</span><span>Nivel medio-alto</span></div>
+      <a class="btn-solid" href="tel:+34666212895">Llamar para reservar</a>
+    </div>
+  </div>
+</section>
+
+<section id="opiniones" style="background:var(--bg2);">
+  <div class="wrap">
+    <div class="shead">
+      <div><span class="kicker">Lo que dicen en Google</span><h2>Opiniones de clientes</h2></div>
+      <p>Reseñas reales de comensales, resumidas de nuestro perfil de Google Maps.</p>
+    </div>
+    <div class="reviews">
+      <div class="rcard">
+        <div class="stars">★★★★★</div>
+        <p>Comensales llegados de fuera destacan el trato cercano de José y su equipo, y lo recomiendan sin dudarlo.</p>
+        <div class="who">Reseña en Google</div>
+      </div>
+      <div class="rcard">
+        <div class="stars">★★★★★</div>
+        <p>Se valora especialmente el comedor cuidado, la terraza renovada, las tapas generosas y unos postres caseros que no dejan indiferente.</p>
+        <div class="who">Reseña en Google</div>
+      </div>
+      <div class="rcard">
+        <div class="stars">★★★★★</div>
+        <p>Clientes que reservan sin mesa reservada agradecen la atención profesional del personal y el detalle de un chupito de cortesía al final de la cena.</p>
+        <div class="who">Reseña en Google</div>
+      </div>
+    </div>
+    <div class="review-cta"><a href="https://search.google.com/local/writereview?placeid=ChIJU2f_3BPOEQ0RDyDzCbSwRMo" target="_blank" rel="noopener">Déjanos tu opinión en Google →</a></div>
+  </div>
+</section>
+
+<section id="ubicacion">
+  <div class="wrap">
+    <div class="shead">
+      <div><span class="kicker">Cómo llegar</span><h2>Calle Lazareto, 9 — Corrales</h2></div>
+      <p>En el corazón de Corrales, a un paso de la ría de Huelva. Aparcamiento en calle y frente al establecimiento.</p>
+    </div>
+    <div class="map-wrap">
+      <iframe loading="lazy" src="https://www.google.com/maps?q=La+Tanguela+Calle+Lazareto+9+Corrales+Aljaraque+Huelva&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="fmark">La Tanguela<span class="sub">Restaurante · Corrales</span></div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Visítanos</h4>
+          <p>C. Lazareto, 9<br>21120 Corrales, Huelva</p>
+        </div>
+        <div class="foot-col">
+          <h4>Contacto</h4>
+          <a href="tel:+34666212895">666 21 28 95</a>
+        </div>
+        <div class="foot-col">
+          <h4>Síguenos</h4>
+          <a href="tel:+34666212895">666 21 28 95</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 La Tanguela — Corrales, Aljaraque</span>
+      <span>Horario e información según ficha pública de Google Maps</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
